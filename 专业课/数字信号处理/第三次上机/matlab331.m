@@ -1,0 +1,11 @@
+Wp=2*pi*5000;Ws=2*pi*12000;Ap=2;As=30;
+[n,Wn]=buttord(Wp,Ws,Ap,As,'s');
+[b,a]=butter(n,Wn,'s');
+figure(1);
+freqs(b,a,20000);
+figure(2);
+Wc=2*pi*10.2525*1000;b0=1.0000;b1=3.2361;
+b2=5.2361; b3=5.2361;b4=3.2361;
+b=[Wc.^5];
+a=[1 b4*Wc b3*(Wc.^2) b2*(Wc.^3) b1*(Wc^4) (Wc^5)];
+freqs(b,a,20000);

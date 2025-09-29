@@ -1,0 +1,15 @@
+N=10;n=[0:1:N-1];
+xn1=[1,zeros(1,9)];
+xn2=0.8.^n;
+k=[0:1:N-1];
+WN=exp(-j*2*pi/N);
+nk=n'*k;
+WNnk= WN.^nk;
+xk1=xn1 * WNnk;
+xk2=xn2 * WNnk;
+figure(1);
+subplot(211);stem(n,xn1);xlabel('n');ylabel('x {1}(n)');
+subplot(212);stem(k,abs(xk1));xlabel( 'k');ylabel('|X_{1}(k)|');
+figure(2);
+subplot(211);stem(n,xn2);xlabel('n');ylabel('x {2}(n)');
+subplot(212);stem(k,abs(xk2));xlabel( 'k');ylabel('|X_{2}(k)|');

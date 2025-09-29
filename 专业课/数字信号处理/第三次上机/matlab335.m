@@ -1,0 +1,10 @@
+Wp=500*2*pi;Ws=150*2*pi;Ap=3;As=15;Fs=2000;
+[n,Wn]=buttord(Wp,Ws,Ap,As,'s');
+[b,a]= butter(n, Wn,'s');
+[bn1,an1]=bilinear(b,a,2000);
+[H1,W]= freqz(bn1,an1);
+[bn2,an2]= impinvar(b,a,2000);
+[H2,W]= freqz(bn2,an2);
+plot(W,abs(H1),'-.',W,abs(H2),'-');
+grid;xlabel('频率');ylabel('幅度响应');
+legend('双线性变法','脉冲响应不变法');
