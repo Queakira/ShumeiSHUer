@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{B3471F20-34CA-40F0-A70E-6C831CCBD905}|WK4ZY\\WK4ZY.vcxproj|E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{B3471F20-34CA-40F0-A70E-6C831CCBD905}|WK4ZY\\WK4ZY.vcxproj|solutionrelative:WK4ZY\\WK4ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WK4ZY.cpp",
+              "DocumentMoniker": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "RelativeDocumentMoniker": "WK4ZY\\WK4ZY.cpp",
+              "ToolTip": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "RelativeToolTip": "WK4ZY\\WK4ZY.cpp",
+              "ViewState": "AgIAABwAAAAAAAAAAAAAACYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-11T03:04:12.034Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

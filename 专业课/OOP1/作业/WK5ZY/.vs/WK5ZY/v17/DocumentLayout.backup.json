@@ -1,0 +1,53 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK5ZY\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{079AD378-0E89-4CFC-9E8B-1366B3EA6E2B}|WK5ZY\\WK5ZY.vcxproj|E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK5ZY\\WK5ZY\\WK5ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{079AD378-0E89-4CFC-9E8B-1366B3EA6E2B}|WK5ZY\\WK5ZY.vcxproj|solutionrelative:WK5ZY\\WK5ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A2FE74E1-B743-11D0-AE1A-00A0C90FFFC3}|\u003CMiscFiles\u003E|E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 1,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "WK4ZY.cpp",
+              "DocumentMoniker": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "RelativeDocumentMoniker": "..\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "ToolTip": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "RelativeToolTip": "..\\WK4ZY\\WK4ZY\\WK4ZY.cpp",
+              "ViewState": "AgIAABUAAAAAAAAAAAAAAAAAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-26T07:38:24.522Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WK5ZY.cpp",
+              "DocumentMoniker": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK5ZY\\WK5ZY\\WK5ZY.cpp",
+              "RelativeDocumentMoniker": "WK5ZY\\WK5ZY.cpp",
+              "ToolTip": "E:\\\u5927\u5B66\u6587\u4EF6\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK5ZY\\WK5ZY\\WK5ZY.cpp",
+              "RelativeToolTip": "WK5ZY\\WK5ZY.cpp",
+              "ViewState": "AgIAAAAAAAAAAAAAAADwvxUAAAAfAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-09-26T07:32:43.248Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

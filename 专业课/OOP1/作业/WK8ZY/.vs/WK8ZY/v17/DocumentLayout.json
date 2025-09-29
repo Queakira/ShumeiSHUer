@@ -1,0 +1,37 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "E:\\abc\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK8ZY\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{6258D025-4B0F-48E2-8448-141A7A61F73C}|WK8ZY\\WK8ZY.vcxproj|E:\\abc\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK8ZY\\WK8ZY\\WK8ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}",
+      "RelativeMoniker": "D:0:0:{6258D025-4B0F-48E2-8448-141A7A61F73C}|WK8ZY\\WK8ZY.vcxproj|solutionrelative:WK8ZY\\WK8ZY.cpp||{D0E1A5C6-B359-4E41-9B60-3365922C2A22}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "WK8ZY.cpp",
+              "DocumentMoniker": "E:\\abc\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK8ZY\\WK8ZY\\WK8ZY.cpp",
+              "RelativeDocumentMoniker": "WK8ZY\\WK8ZY.cpp",
+              "ToolTip": "E:\\abc\\24\u5B66\u5E74\\24\u79CB\\OOP\\\u4F5C\u4E1A\\WK8ZY\\WK8ZY\\WK8ZY.cpp",
+              "RelativeToolTip": "WK8ZY\\WK8ZY.cpp",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAAAF8AAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000677|",
+              "WhenOpened": "2024-10-27T06:07:20.92Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
